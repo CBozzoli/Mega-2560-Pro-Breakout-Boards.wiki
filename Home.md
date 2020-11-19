@@ -1,4 +1,7 @@
 # SacAstromech Mega 2560 Pro Breakout Board
+## Acknowledgments
+This breakout board is based on the fantastic [Flthy BreakOut board](https://oshpark.com/shared_projects/EGLjaD6I) for the Pro Mini by Ryan Sondgeroth (flthymcnsty) and the amazing [HP OLED display](https://astromech.net/forums/showthread.php?35515-How-to-Holo-projector-with-OLED-display) by Mimir Reynisson (skelmir).
+
 ## Overview
 These breakout boards are for use with the [Robotdyn Mega 2560 Pro (Embed)](https://robotdyn.com/mega-2560-pro-embed-ch340g-atmega2560-16au.html) and [Mega 2560 Pro Mini](https://robotdyn.com/mega-2560-pro-mini-atmega2560-16au.html) microcontrollers.  The primary difference between the two microcontrollers is that the Embed version has an embedded CH340G USB controller to make programming easier.  The Pro Mini version needs an FTDI breakout in order to be programmed, however the pinout on the board does not match most standard FTDI pinouts.  To make programming easier, I have added a standard FTDI header on the breakout boards for the Pro Mini.  The pin connections for the FTDI header are as follows:
 
